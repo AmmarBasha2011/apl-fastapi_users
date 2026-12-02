@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_users",
+  "package": "fastapi-users",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_users — إدارة المستخدمين في فاست إيه بي آي للغة APL",
+  "description": "إدارة المستخدمين في فاست إيه بي آي. كلمات عربية للغة APL تلف حزمة fastapi_users.",
+  "entry": "fastapi_users_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-users"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_users"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_users"
+}
