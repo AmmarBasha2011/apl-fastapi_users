@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة fastapi_users للغة APL
 
 إدارة المستخدمين في فاست إيه بي آي. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_users`.
